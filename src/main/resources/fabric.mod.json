@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimatecustomcrosshair",
+  "version": "${version}",
+  "name": "Ultimate Custom Crosshair",
+  "description": "Fully customizable crosshair with 30+ presets and pixel-perfect editor",
+  "authors": [
+    "geturplugins"
+  ],
+  "contact": {
+    "discord": "geturplugins"
+  },
+  "license": "ARR",
+  "icon": "assets/ultimate-custom-crosshair/iconnnn.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.ultimatecustomcrosshair.UltimateCustomCrosshairClient"
+    ],
+    "modmenu": [
+      "com.ultimatecustomcrosshair.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "ultimate-custom-crosshair.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft":    ">=1.21.9 <=1.21.11",
+    "java":         ">=21",
+    "fabric-api":   "*"
+  },
+  "suggests": {
+    "modmenu": ">=16.0.0"
+  }
+}
